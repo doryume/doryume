@@ -66,22 +66,4 @@ I'm a self-driven learner building a career at the intersection of Networking, C
 
 *I'll update this table as I go — no badges until they're earned.*
 
----
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.shion.dev/api?username=doryume&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![Streak Stats](https://streak-stats.demolab.com/?user=doryume&theme=tokyonight&hide_border=false)<br/>
-![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=doryume&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=doryume&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4)
-
-### ✍️ Random Dev Quote
-
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-
 *"The only way to learn security is to understand the system you're defending."*
